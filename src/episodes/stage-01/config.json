@@ -1,0 +1,60 @@
+{
+  "cine": {
+    "intro": "먼 별 하나에 불이 켜진다.\n그곳에서 한 사람이 공책에 하루를 적는다.",
+    "reward": "공책의 새 장이 넘어간다.\n골목 화분마다 새순이 오른다."
+  },
+  "sound": {
+    "key": "hearth",
+    "chords": [
+      [
+        41,
+        53,
+        57,
+        60
+      ],
+      [
+        46,
+        53,
+        58,
+        62
+      ],
+      [
+        43,
+        50,
+        55,
+        58
+      ],
+      [
+        48,
+        52,
+        55,
+        58
+      ]
+    ],
+    "tempo": 1.78,
+    "lead": "flute",
+    "pad": "sine",
+    "ambience": "indoor"
+  },
+  "art": "flat",
+  "letter": {
+    "to": 15,
+    "if": "meal",
+    "item": "경로당 텃밭 꽃씨",
+    "text": "우체부가 신이어 어르신이 보낸 꽃씨 봉투를 건넨다. \"경로당 텃밭에서 받은 씨앗이오. 벌들 먹을 꽃이 피었으면 좋겠어요.\""
+  },
+  "eventMoods": {
+    "pension": "neutral",
+    "bill": "worried",
+    "knee": "worried",
+    "snow": "worried",
+    "flu": "worried",
+    "offer": "neutral",
+    "call": "worried",
+    "leak": "sad",
+    "alley": "hopeful",
+    "rent": "worried",
+    "daughter": "neutral",
+    "spring": "determined"
+  }
+}

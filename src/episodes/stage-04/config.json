@@ -1,0 +1,60 @@
+{
+  "cine": {
+    "intro": "바다 위로 별 하나가 낮게 뜬다.\n그곳에 물 건너 교실을 바라보는 아이가 있다.",
+    "reward": "배가 선착장을 떠난다.\n섬과 교실 사이에 물길 하나가 놓였다."
+  },
+  "sound": {
+    "key": "tide",
+    "chords": [
+      [
+        50,
+        57,
+        62,
+        65
+      ],
+      [
+        48,
+        55,
+        60,
+        64
+      ],
+      [
+        46,
+        53,
+        58,
+        62
+      ],
+      [
+        45,
+        52,
+        57,
+        61
+      ]
+    ],
+    "tempo": 1.08,
+    "lead": "marimba",
+    "pad": "triangle",
+    "ambience": "sea"
+  },
+  "art": "flat",
+  "letter": {
+    "to": 14,
+    "if": "tutor",
+    "item": "과학반 수온 기록표",
+    "text": "우체부가 조용한 학생이 보낸 수온 기록표를 건넨다. \"공부방 동생들이랑 아침마다 선착장에서 잰 바다 온도예요. 조업 나가실 때 보세요.\""
+  },
+  "eventMoods": {
+    "screen": "hopeful",
+    "nets": "worried",
+    "signal": "worried",
+    "typhoon": "worried",
+    "fog": "sad",
+    "summer": "hopeful",
+    "grandma": "worried",
+    "festival": "hopeful",
+    "study": "determined",
+    "apply": "determined",
+    "winter": "neutral",
+    "boat": "determined"
+  }
+}

@@ -1,0 +1,77 @@
+/* @order 1-0045 */
+.choices{display:grid;gap:7px}
+
+/* @order 1-0046 */
+.choice{display:flex;align-items:center;text-align:left;gap:13px;padding:11px 14px;background:#263445bb;min-height:49px}
+
+/* @order 1-0047 */
+.choice .key{width:25px;height:25px;display:grid;place-items:center;border:1px solid #d8bc8570;color:var(--gold);font:14px Georgia,serif;flex:none;transform:rotate(0deg)}
+
+/* @order 1-0048 */
+.choice .arrow{margin-left:auto;color:var(--gold);font-size:20px}
+
+/* @order 1-0121 */
+.choice{border-radius:3px}
+
+/* @order 1-0192 */
+.choice{border-radius:7px;background:linear-gradient(100deg,#243447f2,#152537eb);border-color:#a8bdd443;min-height:48px}
+
+/* @order 1-0193 */
+.choice:hover:not(:disabled){background:#304b58;border-color:#7cb78b}
+
+/* @order 1-0194 */
+.choice .key{border-radius:5px;border-color:#96b7a680;color:#e0eedf}
+
+/* @order 1-0245 */
+body,button,a,.small,.goalhead,.hint,.stats,.choice,.chapter,.result,details,.feedback{font-family:var(--ui-font)}
+
+/* @order 1-0265 */
+.dialogue .choice{font:600 14px/1.5 var(--ui-font);word-break:keep-all}
+
+/* @order 1-0266 */
+.choice .key{font:600 12px var(--ui-font)}
+
+/* @order 1-0281 */
+.play .choice{animation:choice-arrive .38s ease-out both}
+
+/* @order 1-0282 */
+.play .choice:nth-child(2){animation-delay:.06s}
+
+/* @order 1-0283 */
+.play .choice:nth-child(3){animation-delay:.12s}
+
+/* @order 1-0343 */
+.choice .clabel{display:flex;flex-direction:column;gap:2px;min-width:0}
+
+/* @order 1-0344 */
+.ctag{font:500 11px/1.35 var(--ui-font);color:#a9d3b4}
+
+/* @order 1-0345 */
+.ctag.risk{color:#f0c27a}
+
+/* @order 1-0346 */
+.choice .impact{margin-left:auto;display:flex;gap:5px;flex:none;font-size:13px}
+
+/* @order 1-0347 */
+.choice .impact i{font-style:normal}
+
+/* @order 1-0348 */
+.choice .impact+.arrow{margin-left:4px}
+
+/* @order 2-0002 */
+body[data-text=l] .play .story-copy,body[data-text=l] .choice .clabel,body[data-text=l] .echo,body[data-text=l] .yun-card p,body[data-text=l] .letter-card p{font-size:1.14em}
+
+/* @order 2-0003 */
+body[data-text=xl] .play .story-copy,body[data-text=xl] .choice .clabel,body[data-text=xl] .echo,body[data-text=xl] .yun-card p,body[data-text=xl] .letter-card p{font-size:1.3em}
+
+/* @order 2-0014 */
+.ctag.yun{color:#d9a79f!important}
+
+/* @order 2-0015 */
+.ctag.rest{color:#a9c7b6!important}
+
+/* @order 2-0016 */
+.impact.foresee{display:flex;flex-direction:column;align-items:flex-end;gap:1px;min-width:0}
+
+/* @order 2-0017 */
+.impact.foresee i{font:500 11px/1.35 var(--ui-font);font-style:normal;white-space:nowrap;letter-spacing:.01em}

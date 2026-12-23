@@ -1,0 +1,60 @@
+{
+  "cine": {
+    "intro": "별 하나가 가까워진다.\n그곳에 세 번의 재난을 지나온 사람이 있다.",
+    "reward": "큰비가 지나간 골목에 불이 켜졌다.\n함께 지킨 집이 거기 있었다."
+  },
+  "sound": {
+    "key": "shelter",
+    "chords": [
+      [
+        45,
+        52,
+        57,
+        60
+      ],
+      [
+        41,
+        48,
+        53,
+        57
+      ],
+      [
+        48,
+        55,
+        60,
+        64
+      ],
+      [
+        40,
+        47,
+        52,
+        56
+      ]
+    ],
+    "tempo": 1.85,
+    "lead": "bell",
+    "pad": "sine",
+    "ambience": "rain"
+  },
+  "art": "flat",
+  "letter": {
+    "to": 9,
+    "if": "partner",
+    "item": "대피 지도 만드는 법",
+    "text": "우체부가 안전만이 보낸 봉투를 건넨다. 손으로 그린 대피 지도 만드는 법과 손글씨 한 줄. '길이 끊기기 전에 이웃과 함께 나갈 길부터 그려 두세요.'"
+  },
+  "eventMoods": {
+    "forecast": "worried",
+    "aid": "neutral",
+    "family": "sad",
+    "typhoon": "worried",
+    "heatwave": "worried",
+    "plan": "determined",
+    "quake": "sad",
+    "smoke": "worried",
+    "ledger": "worried",
+    "meeting": "determined",
+    "autumn": "hopeful",
+    "last": "determined"
+  }
+}

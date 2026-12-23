@@ -1,0 +1,62 @@
+/* @order 1-0274 */
+@keyframes scene-breathe{from{transform:scale(1.005) translate(0,0)}to{transform:scale(1.045) translate(-.35%,.25%)}}
+
+/* @order 1-0278 */
+@keyframes star-float{0%,100%{translate:0 0;filter:brightness(1)}50%{translate:0 -4px;filter:brightness(1.15)}}
+
+/* @order 1-0280 */
+@keyframes portrait-breathe{0%,100%{scale:1}50%{scale:1.022 1.012}}
+
+/* @order 1-0284 */
+@keyframes choice-arrive{from{opacity:.55;translate:0 5px}to{opacity:1;translate:0 0}}
+
+/* @order 1-0286 */
+@keyframes bar-change{from{width:var(--previous-width,0%)}to{width:var(--current-width,0%)}}
+
+/* @order 1-0288 */
+@keyframes delta-reveal{from{opacity:0;translate:0 5px}to{opacity:1;translate:0 0}}
+
+/* @order 1-0290 */
+@keyframes ending-arrive{from{opacity:.15;translate:0 8px}to{opacity:1;translate:0 0}}
+
+/* @order 1-0335 */
+@keyframes lrEnter{to{opacity:1}}
+
+/* @order 1-0336 */
+@keyframes lrExit{from{opacity:1}to{opacity:0}}
+
+/* @order 1-0337 */
+@keyframes gemFloat{0%,100%{transform:translateY(0) rotate(-3deg)}50%{transform:translateY(-9px) rotate(3deg)}}
+
+/* @order 1-0338 */
+@keyframes rewardReveal{from{opacity:0;transform:translateY(12px) scale(.97)}to{opacity:1;transform:none}}
+
+/* @order 1-0372 */
+@keyframes card-idle{0%,100%{transform:translateY(0) scaleY(1)}50%{transform:translateY(-1px) scaleY(1.009)}}
+
+/* @order 1-0386 */
+@keyframes rig-in{from{opacity:0;translate:0 6px}to{opacity:1;translate:0 0}}
+
+/* @order 1-0387 */
+@keyframes rig-out{from{opacity:1}to{opacity:0}}
+
+/* @order 1-0392 */
+@keyframes rig-breathe{0%,100%{transform:none}50%{transform:translateY(-2px) scaleY(1.006)}}
+
+/* @order 1-0393 */
+@keyframes rig-nod{0%,100%{transform:none}50%{transform:rotate(1.5deg)}}
+
+/* @order 1-0394 */
+@keyframes rig-arm{0%,100%{transform:none}50%{transform:rotate(-1.3deg)}}
+
+/* @order 1-0395 */
+@keyframes rig-arm2{0%,100%{transform:none}50%{transform:rotate(1.2deg)}}
+
+/* @order 1-0422 */
+@keyframes expr-in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+
+/* @order 2-0021 */
+@keyframes lr-shake{25%{transform:translateX(-4px)}50%{transform:translateX(3px)}75%{transform:translateX(-2px)}}
+
+/* @order 2-0112 */
+@keyframes mg-in{from{opacity:0;transform:translateY(6px)}}

@@ -1,0 +1,18 @@
+/* @order 2-0126 */
+.mg-gauges{display:grid;gap:8px}
+
+/* @order 2-0127 */
+.mg-gauges button{display:grid;grid-template-columns:140px 1fr;align-items:center;gap:10px;text-align:left;padding:10px 12px!important;font:15px var(--story-font)!important}
+
+/* @order 2-0128 */
+.mg-gauges i{height:6px;border:1px solid var(--pink)}
+
+/* @order 2-0129 */
+.mg-gauges i b{display:block;height:100%;background:#e4c18b}
+
+/* @order 2-0130 */
+.mg-gauges button.empty{border-color:var(--post)!important;color:var(--post)!important}
+
+/* @order 2-0131 */
+.mg-gauges button.lit{background:#00000010!important}
+/* 물 붓기 */

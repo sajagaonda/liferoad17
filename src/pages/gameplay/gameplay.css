@@ -1,0 +1,108 @@
+/* @order 1-0028 */
+.play{padding-top:100px;gap:0;justify-content:flex-end}
+
+/* @order 1-0029 */
+.play:before{background:linear-gradient(180deg,#10172455,transparent 27%,transparent 48%,#10172470 68%,#101724ed 100%)}
+
+/* @order 1-0030 */
+.hud{position:absolute;top:78px;left:4%;right:4%;display:flex;justify-content:space-between;gap:20px;align-items:flex-start}
+
+/* @order 1-0031 */
+.chapter{background:#182331b8;border-left:2px solid var(--gold);padding:8px 13px;min-width:155px}
+
+/* @order 1-0032 */
+.chapter strong{display:block;font-size:14px;letter-spacing:.08em}
+
+/* @order 1-0043 */
+.dialogue{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:center;padding:20px 24px;background:linear-gradient(100deg,#17212ef5,#182330ed);border:1px solid var(--line);border-top:2px solid #d6b789;border-radius:6px;box-shadow:0 10px 40px #0005}
+
+/* @order 1-0044 */
+.dialogue p{font-size:16px;line-height:1.65}
+
+/* @order 1-0050 */
+.feedback{position:absolute;bottom:calc(4% + 235px);left:4%;max-width:min(620px,92%);background:#182330e8;border-left:2px solid var(--gold);padding:7px 12px;font-size:13px;color:#f1e0c5}
+
+/* @order 1-0096 */
+.play .chapter,.dialogue{border-top-color:#3F7E44}
+
+/* @order 1-0097 */
+.play .chapter{border-left-color:#3F7E44}
+
+/* @order 1-0120 */
+.dialogue{background:linear-gradient(100deg,#10151edb,#10151ef0);border-radius:3px}
+
+/* @order 1-0186 */
+.chapter{border:1px solid #b8d1ea40;border-left:3px solid #3F7E44;border-radius:8px;background:#101b2ce8;padding:9px 12px}
+
+/* @order 1-0189 */
+.chapter .kname{font-size:10px}
+
+/* @order 1-0191 */
+.dialogue{border-radius:12px;border:1px solid #adc4df45;border-top:2px solid #3F7E44;background:linear-gradient(100deg,#0b1423eb,#101c2deb);padding:17px 22px;gap:24px}
+
+/* @order 1-0198 */
+.play:before{background:linear-gradient(180deg,#07101c40,transparent 28%,transparent 47%,#07101c33 65%,#07101cb3 100%)}
+
+/* @order 1-0237 */
+.play .chapter .kname{font-size:10px}
+
+/* @order 1-0262 */
+.play{padding-bottom:var(--safe-bottom);gap:10px}
+
+/* @order 1-0263 */
+.play .dialogue{grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);padding:clamp(16px,2vw,26px);gap:clamp(16px,2.6vw,36px);align-items:center}
+
+/* @order 1-0264 */
+.dialogue h2{font-family:var(--story-font);font-size:clamp(23px,2.3vw,34px);margin:5px 0 10px}
+
+/* @order 1-0267 */
+.play .feedback{position:static;align-self:flex-start;max-width:min(680px,100%);margin:0;font:13px/1.6 var(--ui-font)}
+
+/* @order 1-0349 */
+.feedback .enter-note{display:block;margin-top:3px;color:#ffcf9a}
+
+/* @order 1-0398 */
+.play .hud{z-index:2}
+
+/* @order 1-0399 */
+.play .feedback,.play .dialogue{position:relative;z-index:1;bottom:auto}
+
+/* @order 1-0416 */
+.play .chapter{border-left-color:var(--stage,#3F7E44)}
+
+/* @order 1-0417 */
+.play .chapter,.play .dialogue{border-top-color:var(--stage,#3F7E44)}
+
+/* @order 2-0007 */
+.echo{margin:10px 0 0;padding:0 0 0 12px;border-left:1px solid var(--gold);font:14px/1.75 var(--story-font);color:#d9cdb8;word-break:keep-all}
+
+/* @order 2-0008 */
+.yun-card,.letter-card{margin:10px 0 0;padding:8px 12px 9px;background:#0f1722b3;border:1px solid var(--line);border-top:2px solid var(--post);border-radius:4px}
+
+/* @order 2-0009 */
+.letter-card{border-top-color:var(--gold)}
+
+/* @order 2-0010 */
+.yun-card b,.letter-card b{display:block;font:600 11px/1.5 var(--ui-font);letter-spacing:.14em;color:#d9a79f;margin-bottom:1px}
+
+/* @order 2-0011 */
+.letter-card b{color:var(--gold)}
+
+/* @order 2-0012 */
+.yun-card p,.letter-card p{margin:0;font:14px/1.7 var(--story-font);color:#efe6d6;word-break:keep-all}
+
+/* @order 2-0013 */
+.letter-card small{display:block;margin-top:3px;font:12px var(--ui-font);color:#a9b8a0}
+
+/* @order 2-0018 */
+.dialogue.is-crisis{border-top:2px solid var(--post)}
+
+/* @order 2-0019 */
+.crisis-tag{display:block;margin:0 0 2px;font:700 11px/1.4 var(--ui-font);letter-spacing:.42em;color:#e08a80}
+
+/* @order 2-0022 */
+.hud-tools{display:flex;justify-content:flex-end;margin-top:6px}
+
+/* @order 2-0023 */
+.hud-tools button{font:500 11px var(--ui-font);padding:4px 9px;border-radius:4px;background:#0a1527c4;color:#cfd8e3;border:1px solid #9ab3ce38}
+/* 엔딩 */

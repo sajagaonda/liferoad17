@@ -1,0 +1,17 @@
+/* @order 2-0205 */
+.mg-sky{position:relative;height:250px;background:#0b1220;border:1px solid var(--prule);border-radius:4px}
+
+/* @order 2-0206 */
+.mg-sky svg{position:absolute;inset:0;width:100%;height:100%}
+
+/* @order 2-0207 */
+.mg-sky polyline{fill:none;stroke:#efe6d6;stroke-width:.4}
+
+/* @order 2-0208 */
+.mg-sky button{position:absolute;transform:translate(-50%,-50%);width:30px;height:30px;padding:0!important;border-radius:50%!important;border-color:#efe6d680!important;color:#efe6d6!important;font:12px var(--ui-font)!important}
+
+/* @order 2-0209 */
+.mg-sky button.lit{background:#e4c18b!important;color:#17212e!important}
+
+/* @order 2-0210 */
+.mg-sky button.shake{animation:lr-shake .3s}

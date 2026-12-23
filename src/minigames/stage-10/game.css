@@ -1,0 +1,18 @@
+/* @order 2-0156 */
+.mg-pairs{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
+
+/* @order 2-0157 */
+.mg-pairs button{height:66px;padding:4px!important;background:var(--paper2)!important;border-color:#9ab3ce45!important}
+
+/* @order 2-0158 */
+.mg-pairs button span{visibility:hidden;font:14px/1.35 var(--story-font)}
+
+/* @order 2-0159 */
+.mg-pairs button.open{background:#31435a!important;border-color:#e4c18b!important}
+
+/* @order 2-0160 */
+.mg-pairs button.open span{visibility:visible}
+
+/* @order 2-0161 */
+.mg-pairs button.done{opacity:.45}
+/* 길 */

@@ -1,0 +1,61 @@
+{
+  "cine": {
+    "intro": "별 하나가 가까워진다.\n그곳에 조용해진 벌통 앞에 선 사람이 있다.",
+    "reward": "둑길의 꽃 사이로 벌들이 날아오른다.\n들판이 다시 낮게 웅웅거린다."
+  },
+  "sound": {
+    "key": "bloom",
+    "chords": [
+      [
+        53,
+        60,
+        65,
+        69
+      ],
+      [
+        50,
+        57,
+        62,
+        65
+      ],
+      [
+        46,
+        53,
+        58,
+        62
+      ],
+      [
+        48,
+        55,
+        60,
+        64
+      ]
+    ],
+    "tempo": 1.3,
+    "lead": "marimba",
+    "pad": "triangle",
+    "ambience": "bees"
+  },
+  "art": "flat",
+  "letter": {
+    "to": 2,
+    "if": "meadow",
+    "item": "꽃가루받이용 벌통",
+    "text": "우체부가 나헌희 양봉가가 보낸 꽃가루받이용 벌통 두 개를 건넨다. 쪽지에는 \"양파꽃 필 무렵 우리 벌이 일손을 보탤 거예요.\"라고 적혀 있다."
+  },
+  "eventMoods": {
+    "quiet": "sad",
+    "sample": "worried",
+    "orchard": "worried",
+    "frost": "worried",
+    "drymay": "worried",
+    "rain": "sad",
+    "meadow": "hopeful",
+    "mite": "worried",
+    "market": "sad",
+    "ledger": "worried",
+    "meeting": "determined",
+    "winter": "determined",
+    "last": "hopeful"
+  }
+}

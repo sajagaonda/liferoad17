@@ -1,0 +1,60 @@
+{
+  "cine": {
+    "intro": "별 하나가 가까워진다.\n그곳에 자기 일자리를 찾아 나선 사람이 있다.",
+    "reward": "문턱이 하나 낮아졌다.\n누군가의 출근길이 조금 넓어졌다."
+  },
+  "sound": {
+    "key": "stride",
+    "chords": [
+      [
+        48,
+        55,
+        59,
+        64
+      ],
+      [
+        45,
+        52,
+        55,
+        60
+      ],
+      [
+        41,
+        48,
+        52,
+        57
+      ],
+      [
+        43,
+        50,
+        55,
+        62
+      ]
+    ],
+    "tempo": 1.12,
+    "lead": "marimba",
+    "pad": "sine",
+    "ambience": "city"
+  },
+  "art": "flat",
+  "letter": {
+    "to": 8,
+    "if": "petition",
+    "item": "근로계약서 확인 목록",
+    "text": "우체부가 고용혜가 보낸 봉투를 건넨다. 근로계약서 확인 목록 한 장과 손글씨 한 줄. '서명하기 전에 한 줄씩 소리 내어 읽고, 모르면 꼭 물어보세요.'"
+  },
+  "eventMoods": {
+    "resume": "determined",
+    "phone": "neutral",
+    "table": "sad",
+    "rain": "worried",
+    "lift": "worried",
+    "proposal": "determined",
+    "desk": "neutral",
+    "bus": "worried",
+    "ledger": "neutral",
+    "review": "determined",
+    "contract": "neutral",
+    "next": "determined"
+  }
+}

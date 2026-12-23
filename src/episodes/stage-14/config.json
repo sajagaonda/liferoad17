@@ -1,0 +1,60 @@
+{
+  "cine": {
+    "intro": "별 하나가 가까워진다.\n그곳에 변해 가는 바다를 지켜보는 사람이 있다.",
+    "reward": "돌아온 어린 고기들이 물결 아래 반짝인다.\n바다가 다시 숨을 고른다."
+  },
+  "sound": {
+    "key": "tide",
+    "chords": [
+      [
+        45,
+        52,
+        57,
+        60
+      ],
+      [
+        41,
+        48,
+        53,
+        57
+      ],
+      [
+        43,
+        50,
+        55,
+        59
+      ],
+      [
+        40,
+        47,
+        52,
+        55
+      ]
+    ],
+    "tempo": 1.85,
+    "lead": "flute",
+    "pad": "sine",
+    "ambience": "sea"
+  },
+  "art": "flat",
+  "letter": {
+    "to": 17,
+    "if": "ghost",
+    "item": "폐그물 한 묶음",
+    "text": "우체부가 조업중 선장이 보낸 폐그물 한 묶음을 건넨다. 쪽지에는 \"바다에서 건진 그물입니다. 튼튼한 끈으로 다시 살려 주세요.\"라고 적혀 있다."
+  },
+  "eventMoods": {
+    "first": "neutral",
+    "auction": "worried",
+    "crew": "worried",
+    "storm": "worried",
+    "heat": "worried",
+    "coop": "hopeful",
+    "jelly": "sad",
+    "oil": "worried",
+    "ledger": "worried",
+    "meeting": "determined",
+    "closing": "determined",
+    "last": "hopeful"
+  }
+}

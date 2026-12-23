@@ -1,0 +1,26 @@
+/* @order 1-0381 */
+.rig-stage{position:relative;width:100%;height:100%}
+
+/* @order 1-0382 */
+.rig-frame{position:absolute;inset:0}
+
+/* @order 1-0383 */
+.rig-svg{display:block;width:100%;height:100%;overflow:visible}
+
+/* @order 1-0384 */
+.rig-frame.rig-in{animation:rig-in .5s ease both}
+
+/* @order 1-0385 */
+.rig-frame.rig-out{animation:rig-out .5s ease both}
+
+/* @order 1-0388 */
+.rig14 .rig-torso{animation:rig-breathe 4.8s ease-in-out infinite}
+
+/* @order 1-0389 */
+.rig14 .rig-head{animation:rig-nod 6.4s ease-in-out infinite}
+
+/* @order 1-0390 */
+.rig14 .rig-left{animation:rig-arm 5.4s ease-in-out infinite}
+
+/* @order 1-0391 */
+.rig14 .rig-right{animation:rig-arm2 6.1s ease-in-out infinite}

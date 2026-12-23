@@ -1,0 +1,18 @@
+/* @order 2-0162 */
+.mg-maze{display:grid;grid-template-columns:repeat(var(--n),1fr);gap:3px;width:min(330px,100%);margin:0 auto}
+
+/* @order 2-0163 */
+.mg-maze button{aspect-ratio:1;min-width:0;padding:0!important;border-color:var(--prule)!important;font:11px var(--ui-font)!important}
+
+/* @order 2-0164 */
+.mg-maze button.wall{background:#55606e!important;border-color:#55606e!important}
+
+/* @order 2-0165 */
+.mg-maze button.water{background:#4f7ea0!important;border-color:#4f7ea0!important}
+
+/* @order 2-0166 */
+.mg-maze button.me{background:#e4c18b!important;color:#17212e!important}
+
+/* @order 2-0167 */
+.mg-maze button.goal{border:2px solid #a9c7b6!important;color:#a9c7b6!important}
+/* 온도 */

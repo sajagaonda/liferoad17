@@ -1,0 +1,1 @@
+<div class="mg-result"><p>${isRest?(ratio>=.6?'숨이 고르다. 어깨가 조금 내려간다.':'숨이 자꾸 짧다. 그래도 잠시 멈췄다.'):ratio>=.999?'손이 먼저 안다.':ratio>=.6?'손이 크게 헛돌지 않았다.':ratio>0?'몇 번은 손이 늦었다.':'오늘은 손이 따라 주지 않았다.'}</p><span>${isRest?esc(labels[1])+' +'+reward:reward?esc(labels[spec.idx])+' +'+reward:'변화 없음'}</span><button class="mg-ok" type="button">계속</button></div>

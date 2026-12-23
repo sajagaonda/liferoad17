@@ -1,0 +1,30 @@
+/* @order 2-0144 */
+.mg-lanes button.net{color:#17212e!important;font:12px var(--ui-font)!important}
+
+/* @order 2-0174 */
+.mg-catch{position:relative}
+
+/* @order 2-0175 */
+.mg-sea{position:relative;height:210px;border:1px solid var(--prule);background:linear-gradient(#1d3242,#14222f);overflow:hidden}
+
+/* @order 2-0176 */
+.mg-drop{position:absolute;transform:translate(-50%,-50%);font:13px var(--story-font);padding:2px 6px;background:#0f1722cc;border:1px solid var(--pink);white-space:nowrap}
+
+/* @order 2-0177 */
+.mg-drop.fish{border-color:#4f7ea0;color:#9fc3dc}
+
+/* @order 2-0178 */
+.mg-drop.yes{background:#e4c18b;color:#17212e}
+
+/* @order 2-0179 */
+.mg-drop.no{border-color:var(--post);color:var(--post)}
+
+/* @order 2-0180 */
+.mg-lanes{display:grid;grid-template-columns:repeat(5,1fr);gap:3px;margin-top:4px}
+
+/* @order 2-0181 */
+.mg-lanes button{height:26px;padding:0!important;border-color:var(--prule)!important}
+
+/* @order 2-0182 */
+.mg-lanes button.net{background:#e4c18b!important;border-color:#e4c18b!important}
+/* 아홉 칸 */

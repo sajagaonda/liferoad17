@@ -1,0 +1,18 @@
+/* @order 2-0183 */
+.mg-grid{display:grid;grid-template-columns:repeat(3,96px);gap:6px;justify-content:center}
+
+/* @order 2-0184 */
+.mg-grid button{height:72px;padding:0!important;font:14px var(--story-font)!important;border-color:var(--prule)!important}
+
+/* @order 2-0185 */
+.mg-grid button.mite{color:var(--post);border-color:var(--post)!important}
+
+/* @order 2-0186 */
+.mg-grid button.bee{color:#e4c18b}
+
+/* @order 2-0187 */
+.mg-grid button.yes{background:#e4c18b!important;color:#17212e!important}
+
+/* @order 2-0188 */
+.mg-grid button.no{background:#b8423a22!important}
+/* 흘러가는 글 */

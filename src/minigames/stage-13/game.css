@@ -1,0 +1,15 @@
+/* @order 2-0168 */
+.mg-hold{display:grid;grid-template-columns:60px 1fr;align-items:center;gap:20px}
+
+/* @order 2-0169 */
+.mg-col{position:relative;height:200px;border:1px solid var(--pink)}
+
+/* @order 2-0171 */
+.mg-col .mg-mark{position:absolute;left:-6px;right:-6px;height:2px;margin-bottom:-1px;background:var(--post)}
+
+/* @order 2-0172 */
+.mg-col .mg-mark.on{background:#a9c7b6}
+
+/* @order 2-0173 */
+.mg-hold .mg-main{justify-self:start}
+/* 받아 내기 */

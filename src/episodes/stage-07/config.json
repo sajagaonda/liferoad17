@@ -1,0 +1,60 @@
+{
+  "cine": {
+    "intro": "바닷가 언덕에 하얀 날개 세 개가 돈다.\n그 아래에서 바람을 모으는 사람이 있다.",
+    "reward": "바닷가 날개가 다시 돈다.\n함께 모은 빛이 다음 세대에게 닿는다."
+  },
+  "sound": {
+    "key": "current",
+    "chords": [
+      [
+        48,
+        55,
+        64,
+        66
+      ],
+      [
+        50,
+        57,
+        62,
+        69
+      ],
+      [
+        52,
+        59,
+        64,
+        67
+      ],
+      [
+        45,
+        52,
+        60,
+        64
+      ]
+    ],
+    "tempo": 1.15,
+    "lead": "bell",
+    "pad": "sine",
+    "ambience": "sky"
+  },
+  "art": "flat",
+  "letter": {
+    "to": 4,
+    "if": "coop",
+    "item": "작은 전기 저장 장치",
+    "text": "우체부가 전길호가 보낸 작은 전기 저장 장치를 건넨다. \"정전되는 밤에도 교실 불 하나는 켜 둘 수 있을 거예요.\"라는 쪽지가 붙어 있다."
+  },
+  "eventMoods": {
+    "lab": "neutral",
+    "budget": "worried",
+    "team": "neutral",
+    "gale": "worried",
+    "calm": "worried",
+    "village": "neutral",
+    "heatwave": "worried",
+    "blackout": "worried",
+    "report": "worried",
+    "hearing": "determined",
+    "paper": "neutral",
+    "winter": "determined"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "cine": {
+    "intro": "마른 저수지 곁에 불 켜진 국숫집 하나가 보인다.\n그곳에 물을 지키는 사람이 있다.",
+    "reward": "마른 개울에 물소리가 돌아왔다.\n함께 지킨 물이 다시 흐른다."
+  },
+  "sound": {
+    "key": "stream",
+    "chords": [
+      [
+        50,
+        57,
+        62,
+        66
+      ],
+      [
+        48,
+        55,
+        60,
+        64
+      ],
+      [
+        45,
+        52,
+        57,
+        62
+      ],
+      [
+        47,
+        54,
+        59,
+        62
+      ]
+    ],
+    "tempo": 1.75,
+    "lead": "flute",
+    "pad": "triangle",
+    "ambience": "wind"
+  },
+  "art": "flat",
+  "letter": {
+    "to": 11,
+    "if": "group",
+    "item": "가뭄과 큰비 대비 수첩",
+    "text": "우체부가 한목음이 보낸 대비 수첩을 건넨다. 가뭄과 큰비를 겪은 마을의 순서가 적혀 있고, 첫 장에 \"물통은 이웃 것까지 세어 두세요.\"라고 쓰여 있다."
+  },
+  "eventMoods": {
+    "tap": "worried",
+    "tank": "worried",
+    "sick": "worried",
+    "heat": "worried",
+    "storm": "worried",
+    "council": "determined",
+    "flood": "worried",
+    "leak": "worried",
+    "ledger": "worried",
+    "plant": "neutral",
+    "summer": "hopeful",
+    "autumn": "determined"
+  }
+}

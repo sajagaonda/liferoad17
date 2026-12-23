@@ -1,0 +1,21 @@
+/* @order 2-0140 */
+.mg-align svg{display:block;width:180px;height:180px;margin:0 auto 6px}
+
+/* @order 2-0141 */
+.mg-align .ring{fill:none;stroke:var(--prule)}
+
+/* @order 2-0142 */
+.mg-align .wind line,.mg-align .wind path{stroke:var(--post);stroke-width:2.4;fill:none}
+
+/* @order 2-0143 */
+.mg-align .wind text{fill:var(--post);stroke:none;font:7px var(--ui-font)}
+
+/* @order 2-0145 */
+.mg-align .rotor line{stroke:var(--pink);stroke-width:3.2;stroke-linecap:round}
+
+/* @order 2-0146 */
+.mg-align .rotor circle{fill:var(--pink)}
+
+/* @order 2-0147 */
+.mg-align .rotor.on line{stroke:#a9c7b6}
+/* 둘러보기 */

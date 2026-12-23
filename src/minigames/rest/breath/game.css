@@ -1,0 +1,11 @@
+/* @order 2-0201 */
+.mg-circle{position:relative;width:200px;height:200px;border-radius:50%!important;margin:0 auto;display:grid;place-items:center;touch-action:none;user-select:none}
+
+/* @order 2-0202 */
+.mg-circle i{position:absolute;inset:0;border-radius:50%;border:1px solid #a9c7b6;background:#a9c7b61a;transform:scale(.3)}
+
+/* @order 2-0203 */
+.mg-circle i.full{background:#e4c18b40;border-color:#e4c18b}
+
+/* @order 2-0204 */
+.mg-circle span{position:relative;font:15px var(--story-font)}

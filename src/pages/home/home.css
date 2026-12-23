@@ -1,0 +1,30 @@
+/* @order 1-0102 */
+body:has(main.home) header{display:none}
+
+/* @order 1-0103 */
+.home{justify-content:center;align-items:center;background-position:center;background-size:cover;text-align:center}
+
+/* @order 1-0104 */
+.home:before{background:linear-gradient(transparent 45%,#07101c88 100%)}
+
+/* @order 1-0105 */
+.home .titlelogo{width:clamp(110px,13vw,210px);height:auto;filter:drop-shadow(0 3px 15px #0005);margin:0 auto}
+
+/* @order 1-0106 */
+.home .homewrap{display:flex;flex-direction:column;align-items:center;gap:10px;min-height:75vh;justify-content:space-between}
+
+/* @order 1-0122 */
+.home .small{color:#fff}
+
+/* @order 1-0107 */
+.homemenu{display:grid;gap:9px;width:min(250px,80vw);margin-bottom:2vh}
+
+/* @order 1-0108 */
+.homemenu button{background:#111a29b8;border:1px solid #ffffff40;backdrop-filter:blur(8px);border-radius:3px}
+
+/* @order 1-0109 */
+.homemenu button:hover{border-color:#f7a441}
+
+/* @order 2-0053 */
+.homemenu button small{margin-left:8px;font-size:.8em;opacity:.7}
+/* 알림: 종이 띠 */

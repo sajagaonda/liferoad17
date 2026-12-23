@@ -1,0 +1,48 @@
+/* @order 1-0019 */
+.panel{background:linear-gradient(120deg,#152033f0,#1d2836d9);border:1px solid var(--line);border-radius:6px;padding:clamp(18px,2.3vw,32px);max-width:690px;box-shadow:0 12px 50px #0003}
+
+/* @order 1-0095 */
+.dialogue p,.intro .panel p,.ending .panel p{font-family:'Noto Serif KR','Nanum Myeongjo',serif;line-height:1.85;word-break:keep-all}
+
+/* @order 1-0233 */
+.goalpage .personcard,.atlas .panel .personcard{grid-template-columns:minmax(0,1fr) 130px;max-width:500px;--goal:#3F7E44}
+
+/* @order 1-0234 */
+.goalpage .personcard{--goal:inherit}
+
+/* @order 1-0239 */
+.intro .panel .sdgicon,.ending .panel .sdgicon{width:52px;height:52px}
+
+/* @order 1-0246 */
+.intro,.ending{padding:90px clamp(24px,4vw,64px) var(--safe-bottom);justify-content:flex-end;gap:16px}
+
+/* @order 1-0247 */
+.intro .panel.right,.ending .panel.right{width:min(560px,48vw);max-width:100%;padding:clamp(22px,2.3vw,32px);border-radius:12px;display:flex;flex-direction:column;gap:16px;background:linear-gradient(135deg,#101c2be8,#162233f0)}
+
+/* @order 1-0248 */
+.intro .goalhead,.ending .goalhead{margin:0}
+
+/* @order 1-0249 */
+.intro h1,.ending h1{font-family:var(--story-font);font-size:clamp(30px,3.15vw,48px);line-height:1.25;letter-spacing:-.055em}
+
+/* @order 1-0250 */
+.intro .panel .story-copy,.ending .panel .story-copy,.dialogue .story-copy{font-family:var(--story-font);font-size:clamp(15px,1.35vw,18px);line-height:1.85;margin:0;word-break:keep-all;white-space:pre-line;color:#f6efe5}
+
+/* @order 1-0285 */
+.play .fill,.ending .fill{animation:bar-change .65s cubic-bezier(.2,.75,.3,1) both;transform-origin:left}
+
+/* @order 1-0342 */
+.intro,.play,.ending{padding-bottom:calc(var(--safe-bottom) + 34px)}
+
+/* @order 1-0373 */
+.intro .panel.right,.ending .panel.right,.ending>.stats{position:relative;z-index:1}
+
+/* @order 2-0004 */
+body[data-text=l] .panel .story-copy{font-size:1.12em}
+
+/* @order 2-0005 */
+body[data-text=xl] .panel .story-copy{font-size:1.26em}
+
+/* @order 2-0006 */
+.story-copy.typing{cursor:pointer}
+/* 놀이 화면 */

@@ -1,0 +1,10 @@
+<h2>메뉴</h2>
+ ${inRun?'<div class="row"><button class="primary" onclick="lr17.close()">계속하기</button><button onclick="lr17.backlog()">지난 이야기</button></div>':''}
+ <h3>글</h3><div class="row"><span>글자 크기</span>${opt('text','m','보통')}${opt('text','l','크게')}${opt('text','xl','아주 크게')}</div>
+ <div class="row"><span>글 나오는 속도</span>${opt('speed','now','바로')}${opt('speed','fast','빠르게')}${opt('speed','slow','천천히')}</div>
+ <h3>선택지 예감</h3><div class="row">${opt('hint','dir','방향만 ▲▼')}${opt('hint','icon','기호만')}${opt('hint','num','숫자까지')}</div>
+ <h3>미니게임</h3><div class="row">${opt('mini',true,'켜기')}${opt('mini',false,'끄기')}<span class="gap"></span>${opt('easy',false,'보통')}${opt('easy',true,'쉽게')}</div>
+ <h3>화면과 소리</h3><div class="row"><button onclick="lr17.full()">${document.fullscreenElement?'전체 화면 끄기':'전체 화면'}</button><button onclick="document.querySelector('.audio-toggle,.sound-toggle,[aria-label^=\\'사운드\\']')?.click()">소리 설정</button></div>
+ <h3>기록</h3><div class="row"><button onclick="lr17.achievements()">도전 과제 ${Object.keys(achGot()).length} / ${ACH.length}</button><button onclick="lr17.notebook()">우체부의 수첩</button><button onclick="lr17.reset()">기록 모두 지우기</button></div>
+ <div class="row nav"><button onclick="lr17.close();map()">별자리로</button><button onclick="lr17.close();home()">처음 화면</button>${window.lr17Steam?.quit?'<button onclick="lr17Steam.quit()">게임 끝내기</button>':''}</div>
+ <p class="small">조작 · 선택 A B C 또는 1 2 3 · 지난 이야기 L · 메뉴 Esc · 방향키로 이동, 엔터로 선택 · 게임 패드: 십자키 이동, A 선택, B 닫기, 시작 메뉴</p>

@@ -1,0 +1,60 @@
+{
+  "cine": {
+    "intro": "별 하나가 가까워진다.\n그곳에 산 너머로 상자를 보내는 사람이 있다.",
+    "reward": "좁은 산길 위로 신호가 닿았다.\n골짜기의 상자가 바깥으로 이어졌다."
+  },
+  "sound": {
+    "key": "valley",
+    "chords": [
+      [
+        43,
+        50,
+        55,
+        59
+      ],
+      [
+        40,
+        47,
+        52,
+        55
+      ],
+      [
+        36,
+        43,
+        48,
+        52
+      ],
+      [
+        38,
+        45,
+        50,
+        54
+      ]
+    ],
+    "tempo": 1.3,
+    "lead": "pluck",
+    "pad": "triangle",
+    "ambience": "birds"
+  },
+  "art": "flat",
+  "letter": {
+    "to": 13,
+    "if": "partner",
+    "item": "표고 원목 체험 제안",
+    "text": "우체부가 한송이가 보낸 봉투를 건넨다. 표고 원목 체험을 함께 꾸리자는 제안서와 손글씨 한 줄. '눈 없는 겨울엔 손님들을 우리 골짜기로도 보내 주세요.'"
+  },
+  "eventMoods": {
+    "first": "hopeful",
+    "complaint": "worried",
+    "harvest": "neutral",
+    "frost": "worried",
+    "heat": "worried",
+    "truck": "neutral",
+    "landslide": "worried",
+    "outage": "worried",
+    "ledger": "worried",
+    "meeting": "determined",
+    "spring": "neutral",
+    "late": "determined"
+  }
+}

@@ -1,0 +1,66 @@
+/* @order 1-0025 */
+.portrait{width:52px;height:52px;object-fit:cover;border-radius:50%;border:1px solid var(--gold);float:right;margin-left:12px}
+
+/* @order 1-0218 */
+.bust{position:relative;overflow:hidden;isolation:isolate;height:145px;margin:0;border:1px solid color-mix(in srgb,var(--goal,#3F7E44) 70%,#e2c395);border-radius:52px 52px 11px 11px;background:#f3e8dc;box-shadow:0 5px 20px #0005}
+
+/* @order 1-0219 */
+.bust img{width:100%;height:100%;object-fit:cover;object-position:50% 35%;display:block}
+
+/* @order 1-0220 */
+.bust.original img{object-fit:contain;object-position:center bottom;background:#fff}
+
+/* @order 1-0221 */
+.bust figcaption{position:absolute;bottom:0;left:0;right:0;text-align:center;font-size:9px;color:white;background:#071523c9;letter-spacing:.02em}
+
+/* @order 1-0222 */
+.bust figcaption:empty{display:none}
+
+/* @order 1-0279 */
+.bust img,.play .portrait{animation:portrait-breathe 6s ease-in-out infinite;transform-origin:50% 88%}
+
+/* @order 1-0370 */
+.card-actor{position:absolute;left:clamp(36px,13vw,240px);bottom:0;height:min(76vh,760px);width:min(30vw,350px);display:flex;align-items:flex-end;justify-content:center;pointer-events:none;z-index:0;filter:drop-shadow(6px 8px 10px #09132155)}
+
+/* @order 1-0371 */
+.card-actor img{height:100%;width:100%;object-fit:contain;object-position:center bottom;transform-origin:50% 100%;animation:card-idle 5.8s ease-in-out infinite;display:block}
+
+/* @order 1-0374 */
+.ending .card-actor{height:min(61vh,590px);bottom:70px;left:clamp(28px,12vw,200px)}
+
+/* @order 1-0375 */
+.bust.original img{background:transparent;object-fit:contain;object-position:center bottom}
+
+/* @order 1-0376 */
+.bust.original{background:linear-gradient(160deg,#f3e8dc,#c8bbab)}
+
+/* @order 1-0377 */
+.play .portrait{object-fit:contain;object-position:center bottom;background:#e6d9c5;border-radius:8px}
+
+/* @order 1-0400 */
+.play .card-actor{left:auto;right:clamp(24px,9vw,190px);bottom:9vh;height:min(70vh,680px)}
+
+/* @order 1-0408 */
+.stage-card-wrap{align-items:flex-end}
+
+/* @order 1-0409 */
+.stage-card{margin:0 0 7vh;width:min(25vw,290px);background:#fffaf0;border-radius:18px;padding:12px 12px 9px;border:3px solid var(--goal);box-shadow:0 14px 40px #0007;transform:rotate(-2deg);animation:card-idle 5.8s ease-in-out infinite}
+
+/* @order 1-0410 */
+.card-actor .stage-card img{width:100%;height:auto;aspect-ratio:400/470;object-fit:contain;object-position:center bottom;display:block;background:linear-gradient(160deg,#f3e8dc,#c8bbab);border-radius:10px;animation:none}
+
+/* @order 1-0411 */
+.stage-card figcaption{font:650 13px/1.4 var(--ui-font);color:#2b2b2b;text-align:center;margin-top:7px;word-break:keep-all}
+
+/* @order 1-0413 */
+body.stage-flat .play .portrait{width:64px;height:64px;background:linear-gradient(160deg,#f3e8dc,#c8bbab);object-fit:cover;object-position:50% 12%}
+
+/* @order 1-0419 */
+.bust.original img{object-fit:cover;object-position:50% 100%}
+/* 표정 바스트: 플레이 중 대화창 뒤에 크게, 표정이 바뀌면 살짝 떠오르며 바뀜 */
+
+/* @order 1-0420 */
+.play .expr-actor{left:auto;right:clamp(24px,8vw,170px);bottom:36vh;height:min(46vh,460px);width:min(46vh,460px)}
+
+/* @order 1-0421 */
+.play .expr-actor img{animation:expr-in .4s ease both,card-idle 5.8s ease-in-out .4s infinite}

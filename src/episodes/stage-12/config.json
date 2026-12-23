@@ -1,0 +1,60 @@
+{
+  "cine": {
+    "intro": "별 하나가 가까워진다.\n그곳에 날마다 버려지는 것을 바라보는 사람이 있다.",
+    "reward": "작아진 봉투 옆으로 병이 돌아왔다.\n부엌에서 다른 길이 시작되었다."
+  },
+  "sound": {
+    "key": "kitchen",
+    "chords": [
+      [
+        50,
+        57,
+        61,
+        66
+      ],
+      [
+        47,
+        54,
+        57,
+        62
+      ],
+      [
+        43,
+        50,
+        54,
+        59
+      ],
+      [
+        45,
+        52,
+        57,
+        61
+      ]
+    ],
+    "tempo": 1.4,
+    "lead": "flute",
+    "pad": "triangle",
+    "ambience": "indoor"
+  },
+  "art": "flat",
+  "letter": {
+    "to": 10,
+    "if": "partner",
+    "item": "리필 가게 일자리 소식",
+    "text": "우체부가 최맑음이 보낸 봉투를 건넨다. 문턱 없는 리필 가게의 일자리 소식과 손글씨 한 줄. '입구에 경사로가 있는지 제가 먼저 다녀와 보았어요.'"
+  },
+  "eventMoods": {
+    "bins": "worried",
+    "parcel": "neutral",
+    "family": "neutral",
+    "holiday": "worried",
+    "mold": "worried",
+    "club": "hopeful",
+    "sale": "neutral",
+    "washer": "worried",
+    "ledger": "neutral",
+    "meeting": "determined",
+    "season": "hopeful",
+    "last": "determined"
+  }
+}

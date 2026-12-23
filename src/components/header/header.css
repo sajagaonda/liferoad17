@@ -1,0 +1,32 @@
+/* @order 1-0010 */
+header{position:absolute;z-index:5;top:0;left:0;right:0;display:flex;justify-content:space-between;align-items:center;padding:18px 4%;background:linear-gradient(#101824e8,transparent);gap:12px}
+
+/* @order 1-0011 */
+header b{font:italic 29px Georgia,serif;letter-spacing:.025em;color:#f6deb6}
+
+/* @order 1-0012 */
+header nav{display:flex;gap:8px}
+
+/* @order 1-0013 */
+header button{font-size:13px;padding:7px 12px;letter-spacing:.03em}
+
+/* @order 1-0099 */
+header .brand{background:none;border:0;padding:0;display:flex;align-items:center}
+
+/* @order 1-0100 */
+header .brand img{width:45px;height:53px;object-fit:contain}
+
+/* @order 1-0101 */
+header{padding:12px 4%}
+
+/* @order 1-0127 */
+header{position:fixed;padding:13px 3.5%;background:linear-gradient(180deg,#06101df5,#06101d90 65%,transparent);z-index:10}
+
+/* @order 1-0128 */
+header nav button{background:#0a1527db;border-color:#9ab3ce45;font-weight:650;padding:9px 15px}
+
+/* @order 1-0129 */
+header nav button:hover:not(:disabled){background:#263b54;border-color:#eeb35e}
+
+/* @order 1-0130 */
+header nav button[hidden]{display:none}

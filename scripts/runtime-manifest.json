@@ -1,0 +1,96 @@
+[
+  {
+    "output": "02-stage-data.js",
+    "parts": [
+      "src/assets/characters.js"
+    ],
+    "prefix": "",
+    "suffix": ""
+  },
+  {
+    "output": "03-scene-art.js",
+    "parts": [
+      "src/systems/scene-art.js"
+    ],
+    "prefix": "",
+    "suffix": ""
+  },
+  {
+    "output": "04-game.js",
+    "parts": [
+      "src/core/state.js",
+      "src/core/engine.js",
+      "src/systems/scene.js",
+      "src/systems/progress.js",
+      "src/components/character/character.js",
+      "src/core/catalog.js",
+      "src/assets/catalog.js",
+      "src/core/router.js",
+      "src/components/sdg/sdg.js",
+      "src/pages/atlas/atlas.js",
+      "src/pages/constellation/constellation.js",
+      "src/pages/home/home.js",
+      "src/pages/intro/intro.js",
+      "src/components/resources/resources.js",
+      "src/pages/gameplay/gameplay.js",
+      "src/pages/ending/ending.js",
+      "src/systems/choice-input.js",
+      "src/systems/stage-13/rig.js",
+      "src/core/bootstrap.js"
+    ],
+    "prefix": "",
+    "suffix": "",
+    "ordered": true
+  },
+  {
+    "output": "05-cinematic.js",
+    "parts": [
+      "src/systems/cinematic/shaders.js",
+      "src/systems/cinematic/canvas2d.js",
+      "src/systems/cinematic/webgl.js"
+    ],
+    "prefix": "",
+    "suffix": ""
+  },
+  {
+    "output": "06-motion.js",
+    "parts": [
+      "src/systems/motion.js"
+    ],
+    "prefix": "",
+    "suffix": ""
+  },
+  {
+    "output": "07-audio.js",
+    "parts": [
+      "src/systems/audio/engine.js",
+      "src/systems/audio/controls.js",
+      "src/systems/audio/cinematic-ui.js"
+    ],
+    "prefix": "(()=>{\n",
+    "suffix": "\n})();\n"
+  },
+  {
+    "output": "09-systems.js",
+    "parts": [
+      "src/systems/extended/shared/index.js",
+      "src/systems/extended/settings/index.js",
+      "src/systems/extended/run-record/index.js",
+      "src/systems/extended/achievements/index.js",
+      "src/systems/extended/notifications/index.js",
+      "src/systems/extended/minigame-modal/index.js",
+      "src/systems/extended/gameplay-effects/index.js",
+      "src/systems/extended/after-choice/index.js",
+      "src/systems/extended/ending-effects/index.js",
+      "src/systems/extended/storage/index.js",
+      "src/systems/extended/hooks/index.js",
+      "src/systems/extended/constellation-effects/index.js",
+      "src/systems/extended/menu/index.js",
+      "src/systems/extended/record-menu/index.js",
+      "src/systems/extended/input/index.js",
+      "src/systems/extended/bootstrap/index.js"
+    ],
+    "prefix": "(function(){\n'use strict';\n",
+    "suffix": "\n})();\n"
+  }
+]

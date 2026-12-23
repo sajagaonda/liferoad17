@@ -1,0 +1,60 @@
+{
+  "cine": {
+    "intro": "새벽 공장 정문 앞에 새 작업복 하나가 서 있다.\n첫 출근을 앞둔 사람이다.",
+    "reward": "수첩 속 질문들이 길이 되었다.\n다치지 않고 돌아오는 저녁이 이어진다."
+  },
+  "sound": {
+    "key": "spark",
+    "chords": [
+      [
+        45,
+        52,
+        57,
+        60
+      ],
+      [
+        41,
+        48,
+        57,
+        60
+      ],
+      [
+        48,
+        55,
+        60,
+        64
+      ],
+      [
+        43,
+        50,
+        59,
+        62
+      ]
+    ],
+    "tempo": 1.08,
+    "lead": "pluck",
+    "pad": "triangle",
+    "ambience": "machine"
+  },
+  "art": "flat",
+  "letter": {
+    "to": 16,
+    "if": "note",
+    "item": "동기들의 응원 엽서",
+    "text": "우체부가 왕성실과 실습 동기들이 보낸 응원 엽서를 건넨다. \"혼자가 아니에요. 도움을 청해도 괜찮아요.\"라고 적혀 있다."
+  },
+  "eventMoods": {
+    "first": "neutral",
+    "contract": "worried",
+    "cover": "worried",
+    "heat": "worried",
+    "frost": "worried",
+    "friends": "hopeful",
+    "rush": "worried",
+    "night": "worried",
+    "pay": "hopeful",
+    "friend": "sad",
+    "offer": "neutral",
+    "graduation": "determined"
+  }
+}

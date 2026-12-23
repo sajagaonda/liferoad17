@@ -1,0 +1,60 @@
+{
+  "cine": {
+    "intro": "별 하나가 가까워진다.\n그곳에 평범한 하루를 되찾으려는 사람이 있다.",
+    "reward": "멈춰 있던 하루가 다시 움직인다.\n곁에 선 사람들의 발소리가 들린다."
+  },
+  "sound": {
+    "key": "dawn",
+    "chords": [
+      [
+        51,
+        58,
+        63,
+        67
+      ],
+      [
+        48,
+        55,
+        60,
+        63
+      ],
+      [
+        44,
+        51,
+        56,
+        60
+      ],
+      [
+        46,
+        53,
+        58,
+        62
+      ]
+    ],
+    "tempo": 2,
+    "lead": "bell",
+    "pad": "sine",
+    "ambience": "indoor"
+  },
+  "art": "flat",
+  "letter": {
+    "to": 5,
+    "if": "circle",
+    "item": "이름표 없는 모임 안내",
+    "text": "우체부가 한 이웃이 보낸 이름표 없는 모임 안내지를 건넨다. 쪽지에는 \"혼자 버티지 않아도 되는 자리가 있어요.\"라고 적혀 있다."
+  },
+  "eventMoods": {
+    "first": "sad",
+    "report": "determined",
+    "work": "worried",
+    "repost": "sad",
+    "chat": "worried",
+    "legal": "determined",
+    "hearing": "worried",
+    "walk": "hopeful",
+    "ledger": "neutral",
+    "circle": "hopeful",
+    "autumn": "neutral",
+    "last": "determined"
+  }
+}

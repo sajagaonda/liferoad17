@@ -1,0 +1,98 @@
+/* @order 1-0272 */
+.motion-scene{position:absolute;inset:0;z-index:-2;overflow:hidden;pointer-events:none;background:inherit}
+
+/* @order 1-0273 */
+.motion-scene .motion-art{position:absolute;inset:0;background-image:inherit;background-size:inherit;background-position:inherit;background-repeat:inherit;transform-origin:50% 45%;animation:scene-breathe 32s ease-in-out infinite alternate;will-change:transform}
+
+/* @order 1-0275 */
+.motion-fx{position:absolute;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none;opacity:.8}
+
+/* @order 1-0276 */
+.motion-toggle{position:fixed;z-index:30;right:14px;bottom:10px;font-size:11px;padding:5px 10px;background:#0a1525e8;color:#dbe3ed;border:1px solid #aabed355;border-radius:20px;min-height:28px}
+
+/* @order 1-0291 */
+body.motion-off .motion-art,body.motion-off .crystal,body.motion-off .bust img,body.motion-off .portrait,body.motion-off .choice,body.motion-off .fill,body.motion-off .delta,body.motion-off .ending .panel{animation:none!important}
+
+/* @order 1-0292 */
+body.motion-off .motion-fx{display:none}
+
+/* @order 1-0295 */
+.rig-canvas{position:absolute;inset:0;width:100%;height:100%;display:block;opacity:0;pointer-events:none}
+
+/* @order 1-0296 */
+.rig-ready .rig-canvas{opacity:1}
+
+/* @order 1-0297 */
+.rig-ready .motion-art{animation:none!important;visibility:hidden}
+
+/* @order 1-0298 */
+.motion-off .rig-canvas{display:none}
+
+/* @order 1-0299 */
+.motion-off .rig-ready .motion-art{visibility:visible}
+
+/* @order 1-0352 */
+.motion-scene{transition:filter .6s}
+
+/* @order 1-0353 */
+.motion-scene:after{content:'';position:absolute;inset:0;pointer-events:none}
+
+/* @order 1-0354 */
+main[data-fx=cold] .motion-scene{filter:saturate(.7) brightness(.86)}
+
+/* @order 1-0355 */
+main[data-fx=cold] .motion-scene:after{background:linear-gradient(#6d94c866,#22386a55);mix-blend-mode:multiply}
+
+/* @order 1-0356 */
+main[data-fx=warm] .motion-scene{filter:brightness(1.16) saturate(.9) sepia(.22)}
+
+/* @order 1-0357 */
+main[data-fx=warm] .motion-scene:after{background:radial-gradient(ellipse at 72% 15%,#ffe2a899,transparent 62%);mix-blend-mode:screen}
+
+/* @order 1-0358 */
+main[data-fx=rain] .motion-scene{filter:saturate(.5) brightness(.68) contrast(1.06)}
+
+/* @order 1-0359 */
+main[data-fx=rain] .motion-scene:after{background:linear-gradient(#33465a70,#0d162490)}
+
+/* @order 1-0360 */
+main[data-fx=dry] .motion-scene{filter:saturate(.45) sepia(.48) brightness(1.04) contrast(1.06)}
+
+/* @order 1-0361 */
+main[data-fx=dry] .motion-scene:after{background:linear-gradient(#e9b97a30,transparent 55%)}
+
+/* @order 1-0362 */
+main[data-fx=dusk] .motion-scene{filter:brightness(.9) saturate(1.1)}
+
+/* @order 1-0363 */
+main[data-fx=dusk] .motion-scene:after{background:linear-gradient(#ff8d4a,#5b2a60);opacity:.42;mix-blend-mode:overlay}
+
+/* @order 1-0364 */
+main[data-fx=night] .motion-scene{filter:brightness(.4) saturate(.65)}
+
+/* @order 1-0365 */
+main[data-fx=night] .motion-scene:after{background:radial-gradient(circle at 76% 42%,#ffc070bb,#ffc07030 20%,transparent 38%);mix-blend-mode:screen}
+
+/* @order 1-0366 */
+main[data-fx=bright] .motion-scene{filter:brightness(1.1) saturate(1.06)}
+
+/* @order 1-0378 */
+body.motion-off .card-actor img{animation:none!important}
+
+/* @order 1-0396 */
+body.motion-off .rig14 *{animation:none!important}
+
+/* @order 1-0412 */
+body.motion-off .stage-card{animation:none}
+
+/* @order 1-0414 */
+body.stage-flat main[data-fx=night] .motion-scene{filter:brightness(.82) saturate(.85)}
+
+/* @order 1-0415 */
+body.stage-flat main[data-fx=dusk] .motion-scene:after{opacity:.25}
+
+/* @order 1-0423 */
+body.motion-off .play .expr-actor img{animation:none}
+
+/* @order 2-0020 */
+main.shake{animation:lr-shake .5s ease}

@@ -1,0 +1,8 @@
+/* @order 1-0251 */
+.game-guide{border-top:1px solid #b9c9dc35;padding:14px 0 0;display:grid;gap:8px;color:#d5dfeb;font-family:var(--ui-font);font-size:13px;line-height:1.6;word-break:keep-all}
+
+/* @order 1-0258 */
+.intro .primary{align-self:flex-start;min-height:46px;padding:12px 18px;margin-top:2px;font-size:14px}
+
+/* @order 1-0269 */
+.intro:before{background:linear-gradient(90deg,transparent 30%,#09132120 65%,#09132135),linear-gradient(0deg,#09132170,transparent 45%)}

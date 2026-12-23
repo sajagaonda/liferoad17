@@ -1,0 +1,234 @@
+/* @order 1-0051 */
+.map{justify-content:center;background:radial-gradient(ellipse at 65% 42%,#384765,#192437 48%,#101625 85%)}
+
+/* @order 1-0052 */
+.map:before{background:radial-gradient(ellipse at 70% 50%,#9a7e7620,transparent 60%)}
+
+/* @order 1-0110 */
+.map{background-image:url(../assets/common/map-background.webp);background-size:cover;background-position:center}
+
+/* @order 1-0111 */
+.map:before{background:linear-gradient(90deg,#07101bb0,transparent 60%)}
+
+/* @order 1-0131 */
+.map{padding:84px 3.5% 24px;justify-content:center;min-height:100svh}
+
+/* @order 1-0132 */
+.map:before{background:linear-gradient(90deg,#06101ce0 0%,#06101c44 45%,#06101c65 100%)}
+
+/* @order 1-0138 */
+.inspect{position:relative;overflow:hidden;border:1px solid #9ab3ce48;border-top:3px solid var(--goal);border-radius:12px;background:linear-gradient(150deg,#17283bec,#081423f5);padding:17px;box-shadow:0 15px 45px #0005}
+
+/* @order 1-0142 */
+.inspect .kname{font-size:12px;color:#c7d5e5}
+
+/* @order 1-0143 */
+.inspect h2{font-size:25px;margin:7px 0}
+
+/* @order 1-0144 */
+.inspect p{font-size:13px;color:#c9d5e4;word-break:keep-all}
+
+/* @order 1-0145 */
+.inspect .primary{width:100%;margin-top:8px;background:#f1b65d;color:#1b2028;border:1px solid #ffd49b;font-size:14px;box-shadow:0 4px 16px #e9a84d30}
+
+/* @order 1-0146 */
+.inspect .secondary{width:100%;margin-top:7px;font-size:13px;background:#192a3e;border-color:#8297b246}
+
+/* @order 1-0153 */
+.starfield{position:relative;min-width:0;border:1px solid #b4c9e02b;border-radius:16px;background:linear-gradient(125deg,#07101d18,#06112233);box-shadow:inset 0 0 60px #07101d30;overflow:hidden;min-height:610px}
+
+/* @order 1-0157 */
+.constellation{position:absolute;inset:55px 12px 40px;display:block}
+
+/* @order 1-0158 */
+.constellation svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+
+/* @order 1-0159 */
+.constellation .star{position:absolute;left:var(--x);top:var(--y);transform:translate(-50%,-50%);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;width:clamp(65px,8vw,106px);padding:7px 1px 5px;border:1px solid transparent;border-radius:12px; background:transparent;isolation:isolate;transition:background .18s,border .18s,filter .18s;outline:none;min-height:74px}
+
+/* @order 1-0160 */
+.constellation .star:hover,.constellation .star:focus-visible{transform:translate(-50%,-50%);background:#0c192cbd;border-color:var(--planet);filter:brightness(1.12)}
+
+/* @order 1-0161 */
+.constellation .star.selected{background:#0c192ceb;border:1px solid var(--planet);box-shadow:0 0 25px color-mix(in srgb,var(--planet),transparent 55%);outline:1px solid #fff3;outline-offset:3px}
+
+/* @order 1-0162 */
+.crystal{position:relative;display:grid;place-items:center;width:45px;height:45px;filter:drop-shadow(0 0 8px color-mix(in srgb,var(--planet),transparent 20%));transition:transform .2s}
+
+/* @order 1-0163 */
+.crystal svg{position:static;width:100%;height:100%;overflow:visible}
+
+/* @order 1-0164 */
+.star.selected .crystal{transform:scale(1.13)}
+
+/* @order 1-0165 */
+.constellation .star .num{position:absolute;top:3px;right:6px;font:700 10px system-ui;color:#f6f8ff;background:#101d2e;border:1px solid #b9cde33c;border-radius:4px;padding:1px 4px}
+
+/* @order 1-0166 */
+.constellation .star .topic{font-size:12px;font-weight:650;color:#f7f8fc;text-shadow:0 2px 4px #000,0 0 10px #000;line-height:1.3;word-break:keep-all;max-width:100%}
+
+/* @order 1-0167 */
+.constellation .star .node-status{font-size:9px;color:#f6c984;line-height:1.2}
+
+/* @order 1-0208 */
+.inspect .kname,.kname{line-height:1.4;display:block}
+
+/* @order 1-0211 */
+.inspect{padding:15px 16px 16px;border-radius:14px;border-top:2px solid var(--goal);background:linear-gradient(150deg,#15273bf7,#081321fa);box-shadow:0 12px 38px #0005}
+
+/* @order 1-0212 */
+.personcard{display:grid;grid-template-columns:minmax(0,1fr) 118px;align-items:center;gap:13px;padding:13px 0 12px;margin:7px 0;border-top:1px solid #a5b5cf32;border-bottom:1px solid #a5b5cf32}
+
+/* @order 1-0213 */
+.personcopy{min-width:0}
+
+/* @order 1-0215 */
+.personcard h2,.inspect .personcard h2{font-size:27px;line-height:1.25;margin:5px 0 4px;font-weight:750}
+
+/* @order 1-0217 */
+.personvoice,.inspect .personvoice{font-size:13px;line-height:1.7;color:#d0deeb;margin:8px 0 0;word-break:keep-all}
+
+/* @order 1-0223 */
+.inspect .primary,.inspect .secondary{min-height:43px;border-radius:7px}
+
+/* @order 1-0224 */
+.inspect .primary{background:linear-gradient(115deg,#f5c782,#e9a94a);color:#16202b;font-weight:750;letter-spacing:.03em}
+
+/* @order 1-0225 */
+.inspect .secondary{border-color:#8398b54d;background:#1a2a40}
+
+/* @order 1-0230 */
+.star.selected .crystal{filter:drop-shadow(0 0 10px var(--planet))}
+
+/* @order 1-0241 */
+.inspect .state:before{background:var(--goal)}
+
+/* @order 1-0277 */
+.constellation .crystal{animation:star-float 5s ease-in-out infinite;animation-delay:calc(var(--motion-i,0)*-.47s)}
+
+/* @order 1-0330 */
+.star.is-earned .crystal{filter:drop-shadow(0 0 8px #b4ffc5) drop-shadow(0 0 15px #3F7E44)}
+
+/* @order 1-0418 */
+.inspect .stage-title{font:650 14px/1.4 var(--ui-font);color:#f3d29f;margin:4px 0 0}
+
+/* @order 2-0045 */
+.end-dex{margin:2px 0 8px;font:12px/1.7 var(--ui-font);color:#8e9bab}
+
+/* @order 2-0046 */
+.end-dex span{margin-left:8px}
+
+/* @order 2-0047 */
+.end-dex span.got{color:#ecd3a6}
+
+/* @order 2-0048 */
+.end-dex span.yun{color:#d9a79f}
+
+/* @order 2-0049 */
+.letter-line{stroke:var(--gold);stroke-opacity:.55;stroke-width:1;stroke-dasharray:3 4}
+
+/* @order 1-0053 */
+.maplayout{display:grid;grid-template-columns:minmax(230px,1fr) minmax(0,2.3fr);gap:4vw;align-items:center;position:relative;z-index:1}
+
+/* @order 1-0054 */
+.mapintro{max-width:390px}
+
+/* @order 1-0055 */
+.mapintro p{color:#c8c8ce}
+
+/* @order 1-0056 */
+.stars{display:grid;grid-template-columns:repeat(6,1fr);gap:18px 12px;align-items:center}
+
+/* @order 1-0057 */
+.star{background:none;border:1px solid transparent;text-align:center;padding:7px 2px;color:#e7e2d8;min-width:0;position:relative}
+
+/* @order 1-0058 */
+.star:disabled{opacity:.66}
+
+/* @order 1-0059 */
+.star.active{border-color:var(--gold);background:#d2af7920;box-shadow:0 0 26px #e7ae5f28}
+
+/* @order 1-0062 */
+.star .num{font:12px Georgia;color:#e9c994;display:block}
+
+/* @order 1-0063 */
+.star .topic{display:block;font-size:11px;line-height:1.3;white-space:normal}
+
+/* @order 1-0064 */
+.star small{display:block;font-size:10px;opacity:.8}
+
+/* @order 1-0065 */
+.starscape{position:absolute;inset:0;z-index:0;pointer-events:none;overflow:hidden}
+
+/* @order 1-0066 */
+.starscape i{position:absolute;background:#f7e8ca;border-radius:50%;opacity:.65;box-shadow:0 0 5px #f4d9ad}
+
+/* @order 1-0085 */
+.star{border-bottom:2px solid var(--planet);background:#111b2d55}
+
+/* @order 1-0086 */
+.star.active{border-color:#3F7E44;box-shadow:0 0 22px #3f7e4488}
+
+/* @order 1-0088 */
+.stars{gap:9px}
+
+/* @order 1-0112 */
+.star{background:transparent;border:0;border-radius:8px}
+
+/* @order 1-0113 */
+.star.active{background:#3f7e4428;outline:1px solid #3f7e44;box-shadow:0 0 25px #3f7e4455}
+
+/* @order 1-0115 */
+.star .num{color:#eee}
+
+/* @order 1-0116 */
+.star .topic{font-size:12px}
+
+/* @order 1-0117 */
+.stars{gap:16px 8px}
+
+/* @order 1-0123 */
+.mapintro .primary{background:#3f7e44;color:#fff;border-color:#73ab77}
+
+/* @order 1-0133 */
+.maplayout{display:grid;grid-template-columns:minmax(250px,320px) minmax(0,1fr);gap:22px;align-items:stretch;width:100%;max-width:1580px;margin:auto}
+
+/* @order 1-0134 */
+.mapintro{max-width:none;display:flex;flex-direction:column;gap:14px;justify-content:center}
+
+/* @order 1-0136 */
+.mapintro h1{font-size:clamp(32px,3.2vw,49px);letter-spacing:-.05em}
+
+/* @order 1-0137 */
+.mapintro>p{margin:0;color:#d2dce7;font-size:14px;word-break:keep-all}
+
+/* @order 1-0149 */
+.mapprogress{display:flex;justify-content:space-between;align-items:center;font-size:12px;color:#d2dce7}
+
+/* @order 1-0150 */
+.mapprogress b{color:#f0b45d;font-variant-numeric:tabular-nums}
+
+/* @order 1-0151 */
+.mapprogressbar{height:3px;background:#a5bbd32e;border-radius:5px;overflow:hidden}
+
+/* @order 1-0152 */
+.mapprogressbar i{display:block;height:100%;background:#f1b65d}
+
+/* @order 1-0209 */
+.maplayout{grid-template-columns:minmax(330px,365px) minmax(0,1fr);gap:clamp(16px,3vw,44px)}
+
+/* @order 1-0210 */
+.mapintro{max-width:none}
+
+/* @order 1-0214 */
+.personlabel{font-size:9px;letter-spacing:.15em;color:#ddc197;font-weight:700}
+
+/* @order 1-0216 */
+.personrole{font-size:12px;font-weight:650;color:#e6d5b8;word-break:keep-all;line-height:1.45}
+
+/* @order 1-0229 */
+.star.selected .star-symbol{display:block}
+
+/* @order 1-0331 */
+.star.is-earned .node-status{color:#baf4c5}
+

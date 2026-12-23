@@ -1,0 +1,15 @@
+/* @order 2-0189 */
+.mg-feed{position:relative;height:240px;overflow:hidden;border:1px solid var(--prule);background:#0f1722cc}
+
+/* @order 2-0190 */
+.mg-post{position:absolute;left:8px;right:8px;display:flex;justify-content:space-between;align-items:center;gap:8px;padding:7px 10px;border-bottom:1px solid var(--prule);font:14px var(--story-font)}
+
+/* @order 2-0191 */
+.mg-post button{padding:3px 10px!important;font-size:12px!important}
+
+/* @order 2-0192 */
+.mg-post.yes{opacity:.35;text-decoration:line-through}
+
+/* @order 2-0193 */
+.mg-post.no{color:var(--post)}
+/* 박음질 */

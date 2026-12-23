@@ -1,0 +1,60 @@
+{
+  "cine": {
+    "intro": "식탁 위에 이력서 한 장이 펼쳐져 있다.\n다시 일을 찾는 사람이 그 앞에 앉아 있다.",
+    "reward": "이력서의 빈 줄이 조금씩 채워졌다.\n아침마다 현관문이 여러 번 열린다."
+  },
+  "sound": {
+    "key": "bloom",
+    "chords": [
+      [
+        53,
+        60,
+        65,
+        69
+      ],
+      [
+        50,
+        57,
+        62,
+        65
+      ],
+      [
+        46,
+        53,
+        58,
+        62
+      ],
+      [
+        48,
+        55,
+        60,
+        64
+      ]
+    ],
+    "tempo": 1.3,
+    "lead": "marimba",
+    "pad": "sine",
+    "ambience": "indoor"
+  },
+  "art": "flat",
+  "letter": {
+    "to": 3,
+    "if": "circle",
+    "item": "아기 옷과 육아 메모",
+    "text": "우체부가 강하나가 보낸 아기 옷과 육아 메모를 건넨다. 메모 끝에 \"혼자 다 하지 마세요. 집안일 표를 나눠 적으세요.\"라고 적혀 있다."
+  },
+  "eventMoods": {
+    "resume": "neutral",
+    "interview": "determined",
+    "chores": "worried",
+    "fever": "worried",
+    "overtime": "worried",
+    "circle": "hopeful",
+    "rain": "worried",
+    "mother": "sad",
+    "payday": "hopeful",
+    "meeting": "determined",
+    "offer": "neutral",
+    "spring": "determined"
+  }
+}

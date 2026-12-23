@@ -1,0 +1,5 @@
+/* @order 2-0117 */
+.mg-plate{min-height:54px;padding:6px;border:1px dashed #9ab3ce66;border-radius:50px;text-align:center}
+
+/* @order 2-0118 */
+.mg-plate.mg-no{border-color:var(--post)}

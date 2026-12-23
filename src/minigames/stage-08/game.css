@@ -1,0 +1,12 @@
+/* @order 2-0148 */
+.mg-spot{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
+
+/* @order 2-0149 */
+.mg-spot button{min-height:58px;padding:6px!important;font:13.5px/1.4 var(--story-font)!important;word-break:keep-all}
+
+/* @order 2-0150 */
+.mg-spot button.yes{background:#e4c18b!important;color:#17212e!important}
+
+/* @order 2-0151 */
+.mg-spot button.no{border-color:var(--post)!important;color:var(--post)!important;opacity:.6}
+/* 상자 */

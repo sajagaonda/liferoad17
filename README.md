@@ -1,29 +1,43 @@
-# LifeRoad17 v0.15 — 03 파일 분리
+# LifeRoad17 v0.15 — 구조 개선 통합판 (STEP 05~10)
 
-원본 게임의 내용·룰·이미지 픽셀을 유지한 Vite 기반 유지보수용 프로젝트입니다.
-Node.js 22.12 이상 권장. npm 설치 후 실행:
+기존 게임의 디자인·스토리·게임 규칙·이미지를 유지하면서 편집용 소스를 세분화한 프로젝트입니다.
+Vite + Vanilla JavaScript. 신규 프레임워크/패키지는 추가하지 않았습니다.
 
-```sh
+## 실행 (Windows PowerShell)
+프로젝트 최상위 폴더에서 Node.js 22.12 이상(또는 20.19 이상 호환 버전)으로 실행합니다.
+
+```powershell
 npm install
+npm run generate
+npm run check
 npm run dev
 ```
 
-터미널의 주소(일반적으로 http://127.0.0.1:5173/)에 접속합니다.
-종료 Ctrl+C. 배포 확인: `npm run build` → `npm run preview`.
-기존 HTML 더블 클릭 방식과 달리 개발 서버를 사용합니다.
+터미널에 표시되는 주소(보통 http://localhost:5173/)에서 확인합니다.
+`npm run build`로 배포본을 생성하고 `npm run preview`로 확인합니다.
+기존 브라우저 저장 데이터는 동일한 origin(프로토콜·호스트·포트)에서만 유지됩니다.
 
-- `index.html`: 진입 HTML 및 스크립트 순서
-- `public/styles`: CSS 2개(원래의 적용 순서 유지)
-- `public/legacy`: 기존 전역 JS를 9개 기능 블록으로 분리
-- `public/assets`: 원본 Base64 이미지 278개를 파일로 추출
-- `docs/requirements.md`: 원본 요청 및 후속 작업 목록
-- `docs/architecture.md`: 코드 위치·디자인 수정 가이드
-- `docs/asset-map.csv`: 원본 이미지 위치/경로/바이트/SHA256
-- `docs/qa.md`: 검증 범위와 미완료 테스트
+## 수정 위치
+- `src/pages/`: 시작, 별자리, 소개, 플레이, 엔딩, 도감별 HTML/CSS/JS.
+- `src/components/`: 인물, 자원, 선택지, SDG, 헤더 등 공통 UI.
+- `src/episodes/stage-XX/`: 인물/스토리/엔딩/도감/연출/미니게임 설정/스테이지 스타일.
+- `src/minigames/stage-XX/`: 스테이지별 미니게임 HTML/CSS/JS.
+- `src/core/`: 공통 규칙, 상태, 게임 진행, 화면 전환.
+- `src/systems/`: 배경, 애니메이션, 사운드, 저장, 업적, 메뉴, 입력 등.
+- `src/styles/`: 변수, 공통 스타일, 반응형 및 신규 오버라이드.
+- `public/assets/`: STEP 03 추출 원본 이미지 278개 (이번 커밋에서는 변경 없음).
 
-`npm run check`는 원본 추출 이미지의 해시와 레거시 JS 문법을 점검합니다.
-이미지를 교체할 때 원본 해시와 달라지는 것은 정상이며 매핑/검증 기준을 갱신해야 합니다.
+## 생성 파일 (직접 편집하지 않기)
+`src/generated/`, `public/runtime/`, `public/styles/`는 편집 소스에서 자동 생성됩니다.
+HTML은 기존 JS 템플릿 표현식 `${...}`가 포함된 템플릿입니다. 표현식은 그대로 유지합니다.
+기존 화면/부가 기능은 전역 변수와 함수 래핑의 실행 순서를 보존하는 호환 계층으로 조립됩니다.
+공통 순수 규칙과 17+2 미니게임은 실제 ES 모듈입니다.
+CSS의 `@order` 및 일부 JS의 `@order` 마커는 기존 적용·실행 순서 보존을 위한 것이므로 지우지 않습니다.
+파일 수정 후 `npm run generate`를 실행하면 됩니다. Vite 개발 서버의 소스 변경 감지 훅도 설정했습니다.
+개발 서버 재로딩 시 현재 플레이 상태가 변경될 수 있으므로 테스트 중 저장을 확인합니다.
 
-**주의:** 검토용 자료이므로 GitHub Private 저장소를 사용하세요. 
-`public/`은 브라우저로 전달되는 파일이므로 비밀값/유료 콘텐츠의 권한 제어를 넣는 곳이 아닙니다.
-원본 HTML은 첫 Git 커밋에 유지하고, 새 루트 `index.html`로 교체합니다.
+## STEP 04에서 업데이트
+다운로드한 통합 패치 ZIP을 프로젝트 루트에 덮어쓰고 `npm run check`를 통과한 뒤
+`scripts/cleanup-step04.ps1`을 실행하여 더 이상 사용하지 않는 9개 레거시 JS 및 17개 단일 JSON을 정리합니다.
+기존 이미지는 포함하지 않으므로 STEP 04 프로젝트가 필요합니다.
+자세한 설명: `docs/architecture.md`, `docs/episodes.md`, `docs/qa.md`, `docs/refactor-05-10.md`.

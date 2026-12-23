@@ -1,0 +1,29 @@
+/* @order 1-0070 */
+.atlas{justify-content:center;align-items:flex-end}
+
+/* @order 1-0071 */
+.atlas .panel{max-width:620px}
+
+/* @order 1-0094 */
+.goalpage{border-top:4px solid var(--goal)}
+
+/* @order 1-0169 */
+.atlas{padding-top:100px;align-items:center;background-position:center}
+
+/* @order 1-0170 */
+.atlas:before{background:linear-gradient(120deg,#081221e0,#081221a6)}
+
+/* @order 1-0185 */
+.goalpage{width:min(620px,100%);border-radius:12px;background:#101e30f5}
+
+/* @order 1-0424 */
+.atlas .panel{max-width:680px}
+
+/* @order 1-0425 */
+.atlas blockquote.interview{margin:6px 0 4px;padding:12px 14px;border-left:3px solid var(--stage,#e4c18b);background:#ffffff0d;border-radius:6px;font:14px/1.8 var(--story-font);color:#efe7da;word-break:keep-all}
+
+/* @order 1-0426 */
+.atlas .ksdg{font:13px/1.6 var(--ui-font);color:#d5dfeb;border:1px solid #ffffff22;border-radius:6px;padding:8px 10px}
+
+/* @order 1-0427 */
+.atlas .ksdg b{display:block;font-size:11px;letter-spacing:.1em;color:#e6c391;margin-bottom:2px}

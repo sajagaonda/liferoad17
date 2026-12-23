@@ -1,0 +1,12 @@
+/* @order 1-0001 */
+:root{color-scheme:dark;--ink:#f5eddf;--gold:#e4c18b;--line:#d8bc8560;--night:#141c29}
+
+/* @order 1-0125 */
+:root{--gold:#f0b45d;--ink:#f7f3ed;--line:#aabed337;--night:#091321}
+
+/* @order 1-0244 */
+:root{--ui-font:system-ui,-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Noto Sans KR','Malgun Gothic',sans-serif;--story-font:'Noto Serif KR','Nanum Myeongjo','AppleMyungjo',serif;--safe-bottom:clamp(24px,5vh,56px)}
+
+/* @order 2-0001 */
+/* v0.15 — 새 요소는 원래 화면의 결(남색 판, 금빛 가는 선, 명조 본문)을 따른다. 놀이와 메뉴도 대화창과 같은 결로. */
+:root{--paper:#17212e;--paper2:#223041;--pink:#f5eddf;--pink2:#aab7c6;--prule:#ffffff1f;--post:#e08a80;--btn:#263445bb;--btnb:#9ab3ce45}

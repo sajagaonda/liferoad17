@@ -1,0 +1,99 @@
+/* @order 2-0057 */
+.lr-menu,.mg-overlay{position:fixed;inset:0;z-index:90;display:grid;place-items:center;background:#060a1270;padding:16px}
+
+/* @order 2-0058 */
+.lr-menu-card,.mg-card{position:relative;width:min(620px,100%);max-height:90vh;overflow:auto;padding:26px 28px 22px;border-radius:6px;background:linear-gradient(100deg,#17212e,#1a2533);color:var(--pink);border:1px solid var(--line,#d8bc8560);border-top:2px solid #d6b789;box-shadow:0 10px 40px #0007}
+
+/* @order 2-0059 */
+.lr-menu h2,.mg-card h2{margin:0 0 10px;font:600 22px/1.35 var(--story-font);color:var(--pink);letter-spacing:-.01em}
+
+/* @order 2-0060 */
+.lr-menu h2 small{margin-left:8px;font:13px var(--ui-font);color:var(--pink2)}
+
+/* @order 2-0061 */
+.lr-menu h3{margin:16px 0 6px;font:600 11px var(--ui-font);letter-spacing:.24em;color:#e4c18b}
+
+/* @order 2-0062 */
+.lr-menu .row{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:4px 0}
+
+/* @order 2-0063 */
+.lr-menu .row>span{min-width:96px;font:13px var(--ui-font);color:var(--pink2)}
+
+/* @order 2-0064 */
+.lr-menu .row .gap{min-width:14px}
+
+/* @order 2-0065 */
+.lr-menu button,.mg-card button{font:500 13px var(--ui-font);padding:7px 12px;border-radius:2px;background:var(--btn);color:var(--pink);border:1px solid var(--btnb);cursor:pointer}
+
+/* @order 2-0066 */
+.lr-menu button:hover,.mg-card button:hover{background:#31435acc;border-color:#d6b78977}
+
+/* @order 2-0067 */
+.lr-menu button.opt.on{background:#e4c18b;color:#17212e;border-color:#e4c18b}
+
+/* @order 2-0068 */
+.lr-menu button.primary{background:#e4c18b;color:#17212e;border-color:#e4c18b}
+
+/* @order 2-0069 */
+.lr-menu button.danger{border-color:var(--post);color:var(--post)}
+
+/* @order 2-0070 */
+.lr-menu button:focus-visible,.mg-card button:focus-visible{outline:2px solid var(--post);outline-offset:2px}
+
+/* @order 2-0071 */
+.lr-close{position:absolute;top:14px;right:14px;border:0!important;font-size:15px!important;color:var(--pink2)!important}
+
+/* @order 2-0072 */
+.lr-menu .nav{margin-top:16px;padding-top:12px;border-top:1px solid var(--prule)}
+
+/* @order 2-0073 */
+.lr-menu .small{margin-top:14px;font:12px/1.7 var(--ui-font);color:var(--pink2)}
+
+/* @order 2-0074 */
+.lr-menu p{font:14px/1.75 var(--story-font)}
+
+/* @order 2-0075 */
+.backlog,.notebook,.achs{list-style:none;margin:6px 0 0;padding:0;max-height:64vh;overflow:auto}
+
+/* @order 2-0076 */
+.backlog li{padding:10px 0;border-bottom:1px solid var(--prule)}
+
+/* @order 2-0077 */
+.backlog b{font:600 13px var(--ui-font);color:#e4c18b}
+
+/* @order 2-0078 */
+.backlog p{margin:4px 0;font:14px/1.75 var(--story-font)}
+
+/* @order 2-0079 */
+.backlog .pick{color:var(--pink)}
+
+/* @order 2-0080 */
+.backlog .pick:before{content:'→ ';color:var(--pink2)}
+
+/* @order 2-0081 */
+.backlog .res{color:var(--pink2);font-size:13px}
+
+/* @order 2-0082 */
+.backlog li.now b{color:var(--pink)}
+
+/* @order 2-0083 */
+.achs li,.notebook li{display:grid;gap:1px;padding:8px 0;border-bottom:1px solid var(--prule);color:#9ab3ce66}
+
+/* @order 2-0084 */
+.achs li.got,.notebook li.got{color:var(--pink)}
+
+/* @order 2-0085 */
+.achs b,.notebook b{font:600 14px var(--story-font)}
+
+/* @order 2-0086 */
+.achs span,.notebook span{font:13px/1.65 var(--ui-font);color:inherit;opacity:.85}
+
+/* @order 2-0087 */
+.yun-final{margin:12px 0;padding:12px 14px;border-top:2px solid var(--post);background:#0f1722cc;border-radius:4px}
+
+/* @order 2-0088 */
+.yun-final b{font:600 11px var(--ui-font);letter-spacing:.2em;color:var(--post)}
+
+/* @order 2-0089 */
+.yun-final p{margin:6px 0 0;font:15px/1.85 var(--story-font)}
+/* 미니게임 공통 */

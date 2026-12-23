@@ -7,7 +7,11 @@
     "dev": "vite --host 127.0.0.1",
     "build": "vite build",
     "preview": "vite preview --host 127.0.0.1",
-    "check": "node scripts/check-assets.mjs"
+    "check": "node scripts/generate-episodes.mjs --check && node scripts/generate-runtime.mjs --check && node scripts/check-assets.mjs && node scripts/check-rules.mjs && node scripts/check-modules.mjs",
+    "episodes": "node scripts/generate-episodes.mjs",
+    "predev": "npm run generate",
+    "prebuild": "npm run generate",
+    "generate": "node scripts/generate-episodes.mjs && node scripts/generate-runtime.mjs"
   },
   "devDependencies": {
     "vite": "7.2.2"

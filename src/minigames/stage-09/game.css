@@ -1,0 +1,12 @@
+/* @order 2-0152 */
+.mg-scale{display:grid;grid-template-columns:1fr auto;align-items:center;gap:10px;font:14px var(--ui-font)}
+
+/* @order 2-0153 */
+.mg-scale i{height:10px;border:1px solid var(--pink)}
+
+/* @order 2-0154 */
+.mg-scale b{display:block;height:100%;background:#e4c18b}
+
+/* @order 2-0155 */
+.mg-scale b.over{background:var(--post)}
+/* 짝 */

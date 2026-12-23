@@ -1,0 +1,12 @@
+/* @order 2-0123 */
+.mg-track{position:relative;height:30px;border:1px solid var(--btnb);background:#0f1722cc;border-radius:4px;margin:12px 0}
+
+/* @order 2-0124 */
+.mg-zone{position:absolute;top:0;bottom:0;background:#e4c18b33;border-left:1px solid #e4c18b;border-right:1px solid #e4c18b}
+
+/* @order 2-0125 */
+.mg-needle{position:absolute;top:-6px;bottom:-6px;width:2px;margin-left:-1px;background:#f5eddf;box-shadow:0 0 6px #f5eddf88}
+/* 칸 채우기 */
+
+/* @order 2-0170 */
+.mg-col .mg-zone{left:0;right:0;top:auto;border:0;border-top:1px solid var(--pink);border-bottom:1px solid var(--pink)}

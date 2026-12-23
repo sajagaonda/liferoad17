@@ -1,0 +1,59 @@
+{
+  "cine": {
+    "intro": "별 하나가 가까워진다.\n그곳에 겨울을 기다리는 사람이 있다.",
+    "reward": "늦게 온 눈은 사흘 만에 녹았다.\n눈 없는 산길에 발자국이 이어졌다."
+  },
+  "sound": {
+    "key": "winter",
+    "chords": [
+      [
+        50,
+        57,
+        60,
+        64
+      ],
+      [
+        46,
+        53,
+        57,
+        62
+      ],
+      [
+        43,
+        50,
+        53,
+        57
+      ],
+      [
+        48,
+        55,
+        60,
+        64
+      ]
+    ],
+    "tempo": 1.52,
+    "lead": "piano",
+    "pad": "triangle"
+  },
+  "art": "painted",
+  "letter": {
+    "to": 7,
+    "if": "partner",
+    "item": "인공눈 전력 기록표",
+    "text": "우체부가 설원해가 보낸 상자를 건넨다. 산바람 세기와 인공눈 기계의 전력 기록표, 손글씨 한 줄. '바람 센 밤에 남는 전기를 어디에 쓸 수 있을지 궁금합니다.'"
+  },
+  "eventMoods": {
+    "first": "worried",
+    "refund": "worried",
+    "staff": "sad",
+    "cold": "determined",
+    "warm": "worried",
+    "offer": "hopeful",
+    "rain": "worried",
+    "drought": "worried",
+    "ledger": "worried",
+    "meeting": "determined",
+    "spring": "neutral",
+    "late": "determined"
+  }
+}

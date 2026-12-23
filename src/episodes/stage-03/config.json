@@ -1,0 +1,60 @@
+{
+  "cine": {
+    "intro": "안개 너머에서 별 하나가 깜박인다.\n그곳에 먼 병원을 향해 숨을 고르는 사람이 있다.",
+    "reward": "작은 숨소리가 방 안을 채운다.\n먼 길이 조금 가까워졌다."
+  },
+  "sound": {
+    "key": "lullaby",
+    "chords": [
+      [
+        52,
+        59,
+        64,
+        68
+      ],
+      [
+        49,
+        56,
+        61,
+        64
+      ],
+      [
+        45,
+        52,
+        57,
+        61
+      ],
+      [
+        47,
+        54,
+        59,
+        63
+      ]
+    ],
+    "tempo": 1.95,
+    "lead": "bell",
+    "pad": "sine",
+    "ambience": "rain"
+  },
+  "art": "flat",
+  "letter": {
+    "to": 1,
+    "if": "circle",
+    "item": "순회 진료 일정표",
+    "text": "우체부가 예나연 씨가 보낸 순회 진료 일정표를 건넨다. \"진료 버스가 서는 날에 동그라미를 쳤어요. 무릎 꼭 챙기세요.\""
+  },
+  "eventMoods": {
+    "checkup": "neutral",
+    "work": "neutral",
+    "nausea": "worried",
+    "heat": "worried",
+    "washout": "worried",
+    "class": "hopeful",
+    "night": "worried",
+    "sugar": "worried",
+    "bus": "determined",
+    "where": "determined",
+    "labor": "determined",
+    "after": "hopeful"
+  }
+}
