@@ -1,11 +1,13 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { spawnSync } from 'node:child_process';
+import { createAssetResolver } from './resolve-assets.mjs';
 const root=fileURLToPath(new URL('..',import.meta.url));
 const check=process.argv.includes('--check');
+const assets=createAssetResolver(path.join(root,'public'));
 const read=p=>fs.readFileSync(path.join(root,p),'utf8').replace(/\r\n/g,'\n');
 function output(p,text) {
+  text=assets.rewrite(text);
   const f=path.join(root,p);
   if(fs.existsSync(f)&&read(p)===text)return;
   if(check)throw Error('Generated file is stale: '+p+' (npm run generate)');
