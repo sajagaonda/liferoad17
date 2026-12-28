@@ -1,0 +1,11 @@
+LifeRoad17 - Stage 17 expression assets
+
+Place these five prepared expression images in this folder:
+- determined.(webp/png/jpg/jpeg)
+- hopeful.(webp/png/jpg/jpeg)
+- neutral.(webp/png/jpg/jpeg)
+- sad.(webp/png/jpg/jpeg)
+- worried.(webp/png/jpg/jpeg)
+
+The asset resolver accepts WebP, PNG, JPG, and JPEG. Keep one file per base name.
+Recommended dimensions: 512 x 512 px, transparent background (RGBA).
